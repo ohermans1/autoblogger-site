@@ -32,9 +32,9 @@
       "title": "Plan comparison",
       "columns": ["Plan", "Monthly", "Annual", "Publishing", "Key features", "Trial"],
       "rows": [
-        ["Starter (Core)", "$9.95", "$99.95 (save 16%)", "1 SEO blog per week", "Set-and-forget automation, structured articles, internal product links, optimized metadata, AI imagery, and holiday articles", "14 days"],
-        ["Growth (Popular)", "$19.95", "$199.95 (save 16%)", "3 SEO blogs per week", "All Starter features, ChatGPT-5.6, schedule control, social sharing, backlink network, autoSchema, autoLLMs, and a featured Medium article", "14 days"],
-        ["Volume (Daily)", "$29.95", "$299.95 (save 17%)", "Daily SEO blogs", "All Starter features, ChatGPT-5.6, schedule control, social sharing, backlink network, autoSchema, autoLLMs, and a featured Medium article", "14 days"]
+        ["Starter (Core)", "$9.95", "$99.95 (save 16%)", "1 SEO blog per week", "Multi-pass AI writing and editing, set-and-forget automation, structured articles with FAQs, TLDRs and tables of contents, automatic internal product links, optimised HTML and metadata, and AI-generated or selected images", "14 days"],
+        ["Growth (Popular)", "$19.95", "$199.95 (save 16%)", "3 SEO blogs per week", "All Starter features, Pro multi-pass AI writing and editing, smarter topic and keyword targeting, full schedule control, automatic social media sharing, backlink network access, autoSchema and autoLLMs", "14 days"],
+        ["Volume (Daily)", "$29.95", "$299.95 (save 17%)", "Daily SEO blogs", "All Starter features, Pro multi-pass AI writing and editing, smarter topic and keyword targeting, full schedule control, automatic social media sharing, backlink network access, autoSchema and autoLLMs", "14 days"]
       ]
     },
     "changefreq": "monthly",
@@ -44,12 +44,13 @@
   {
     "route": "/other-apps",
     "title": "Other Shopify Apps by autoBlogger | autoLLMs and autoSchema",
-    "description": "Explore related Shopify apps including autoLLMs, autoSchema, autoLock, autoShip, autoStockist, and autoBuy.",
+    "description": "Explore related Shopify apps including autoLLMs, autoSchema, autoGuard, autoLock, autoShip, autoStockist, and autoBuy.",
     "heading": "Other Apps by autoBlogger",
-    "intro": "Explore related Shopify tools for structured data, AI visibility, access control, inventory, shipping prompts, and storefront conversion workflows.",
+    "intro": "Explore related Shopify tools for structured data, AI visibility, security monitoring, access control, inventory, shipping prompts, and storefront conversion workflows.",
     "bullets": [
       "autoLLMs for LLMs.txt and AI discovery support",
       "autoSchema for structured data automation",
+      "autoGuard for automated store security scans and email alerts",
       "autoLock for customer tag access control and members-only content",
       "autoShip, autoStockist, and autoBuy for storefront operations",
       "Built for practical Shopify workflows and merchant usability"

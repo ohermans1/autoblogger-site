@@ -2,6 +2,15 @@ import React from "react";
 import { FiCheck } from "react-icons/fi";
 import { SmartLink } from "./SmartLink";
 
+const proFeatures = [
+  "Pro multi-pass AI writing and editing",
+  "Smarter topic and keyword targeting",
+  "Full publishing schedule control",
+  "Automatic social media sharing",
+  "Backlink network access",
+  "autoSchema and autoLLMs included"
+];
+
 const pricingPlans = [
   {
     title: "Starter (Core)",
@@ -9,14 +18,14 @@ const pricingPlans = [
     yearlyPriceNote: "or $99.95/year and save 16%",
     highlight: "Core weekly SEO publishing",
     features: [
-      "Weekly SEO blog publishing (1 per week)",
-      "Set-and-forget automation",
+      "1 SEO article published each week",
+      "Multi-pass AI writing and editing",
+      "True set-and-forget blog automation",
       "Structured, search-ready articles",
-      "FAQs, TLDRs, table of contents, and more",
+      "FAQs, TLDRs, table of contents and more",
       "Automatic internal product linking",
-      "Optimized HTML and metadata",
-      "Relevant AI-selected imagery",
-      "Automated holiday and sales articles"
+      "Optimised HTML and metadata",
+      "Relevant AI-generated or selected images"
     ],
     trialNote: "14-day free trial"
   },
@@ -27,14 +36,9 @@ const pricingPlans = [
     yearlyPriceNote: "or $199.95/year and save 16%",
     highlight: "Three SEO blogs each week",
     features: [
-      "All Starter features included",
-      "Three SEO blogs each week",
-      "Advanced ChatGPT-5.6 AI model",
-      "Full publishing schedule control",
-      "Automatic social sharing",
-      "Backlink network access",
-      "autoSchema and autoLLMs included",
-      "Featured store article on Medium"
+      "Everything included in Starter",
+      "3 SEO articles published each week",
+      ...proFeatures
     ],
     trialNote: "14-day free trial"
   },
@@ -44,14 +48,9 @@ const pricingPlans = [
     yearlyPriceNote: "or $299.95/year and save 17%",
     highlight: "Daily SEO blog publishing",
     features: [
-      "All Starter features included",
-      "Daily SEO blog publishing",
-      "Advanced ChatGPT-5.6 AI model",
-      "Full publishing schedule control",
-      "Automatic social sharing",
-      "Backlink network access",
-      "autoSchema and autoLLMs included",
-      "Featured store article on Medium"
+      "Everything included in Starter",
+      "Daily SEO article publishing",
+      ...proFeatures
     ],
     trialNote: "14-day free trial"
   }

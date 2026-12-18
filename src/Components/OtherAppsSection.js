@@ -53,6 +53,16 @@ const OtherAppsSection = props => {
       }
     },
     {
+      key: "autoguard",
+      name: "autoGuard | Security Scanner",
+      logo: "https://cdn.shopify.com/app-store/listing_images/588d47683fa6f9fe66fbabf2098fbce3/icon/CNbQ99fyw5gDEAE=.png",
+      description: "Scan your Shopify store for suspicious scripts and checkout redirects and get email alerts about potential threats.",
+      cta: {
+        href: "https://apps.shopify.com/autoguard",
+        label: "View on Shopify App Store"
+      }
+    },
+    {
       key: "autolock",
       name: "autoLock | Tag Page Lock",
       logo: "https://cdn.shopify.com/app-store/listing_images/b5de31ee0c8bd157e5c11238fd7bcfd3/icon/CI_Kvrz21pQDEAE=.png",

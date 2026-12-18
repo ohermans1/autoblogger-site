@@ -36,7 +36,12 @@ test("renders the defining features of Growth and Volume", () => {
   const growth = screen.getByRole("heading", { name: "Growth" }).closest(".pricing-card");
   const volume = screen.getByRole("heading", { name: "Volume (Daily)" }).closest(".pricing-card");
 
-  expect(within(growth).getByText("Advanced ChatGPT-5.6 AI model")).toBeInTheDocument();
-  expect(within(growth).getByText("Backlink network access")).toBeInTheDocument();
-  expect(within(volume).getAllByText("Daily SEO blog publishing")).toHaveLength(2);
+  expect(screen.getByText("Multi-pass AI writing and editing")).toBeInTheDocument();
+  expect(within(growth).getByText("3 SEO articles published each week")).toBeInTheDocument();
+  expect(within(volume).getByText("Daily SEO article publishing")).toBeInTheDocument();
+  for (const card of [growth, volume]) {
+    expect(within(card).getByText("Pro multi-pass AI writing and editing")).toBeInTheDocument();
+    expect(within(card).getByText("Smarter topic and keyword targeting")).toBeInTheDocument();
+    expect(within(card).getByText("Backlink network access")).toBeInTheDocument();
+  }
 });

@@ -60,6 +60,12 @@ const APP_CATALOG_ENTITIES = [
     description: "Adds Google-friendly structured data to Shopify stores for stronger schema coverage and rich result support."
   },
   {
+    name: "autoGuard",
+    url: "https://apps.shopify.com/autoguard",
+    category: "Shopify store security monitoring",
+    description: "Scan your Shopify store for suspicious scripts and checkout redirects and get email alerts about potential threats."
+  },
+  {
     name: "autoLock",
     url: "https://apps.shopify.com/autolock",
     category: "Shopify customer tag access control and page locking",
